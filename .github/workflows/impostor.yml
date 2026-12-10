@@ -1,0 +1,8 @@
+name: impostor
+on: [pull_request]
+jobs:
+  impostor:
+    name: codie/exact-head-review
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "impostor check from GitHub Actions, same name"
